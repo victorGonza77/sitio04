@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #146629;
+    color: #ffffff;
+}
+
+
+.hero {
+    background: url(../img/Gemini_Generated_Image_7fdknl7fdknl7fdk.png) center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-align: center;
+}
+
+.contenido {
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+}
+nav {
+    background-color: #479628; 
+    padding: 15px;
+    border-radius: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1; 
+}
+
+
+nav a {
+    margin: 10px;
+    color: #244220;
+    text-decoration: none;
+}
+
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 30px;
+}
+
+.item {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    color: #244220;
+}
+
+.item i {
+    font-size: 40px;
+    color: #125c18;
+}
+
+.item:hover{
+     transform:translateY(-10px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+.item-testimonios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 30px;
+}
+
+.card {
+    background: #0e6e41;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.content {
+    padding: 10px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: #207933;
+    color: #fff;
+    padding: 20px;
+}
+.pie {
+    text-align: center;
+    background: #207933;
+    color: #fff;
+    padding: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}
